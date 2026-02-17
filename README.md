@@ -9,10 +9,10 @@
 
 ## 🚀 About Me
 
-* 🔭 I’m currently working on personal and academic software projects
+* 🔭 I’m currently working on personal and software development projects
 * 🌱 I’m currently learning **React, Node.js, .NET MAUI and Angular**
 * 👯 I’m looking to collaborate on **Web and Mobile Development projects**
-* 💬 Ask me about **JavaScript, Java, PHP, React, or Backend development**
+* 💬 Ask me about **JavaScript, Java, React, PHP, or Backend development**
 * 🎯 Goal: Become a strong Full Stack Developer
 
 ---
@@ -22,6 +22,7 @@
 ### 💻 Languages
 
 * JavaScript
+* TypeScript
 * Java
 * C#
 * PHP
@@ -38,6 +39,7 @@
 
 * Node.js
 * Spring Boot
+* Java
 * PHP
 
 ### 📱 Mobile
@@ -65,28 +67,16 @@
 
 * Login and registration system using PHP + MySQL
 * Weekly and monthly reports
-* Admin dashboard with graphs
+* Admin dashboard with charts
 * Overtime alerts
 
-### 🔹 University Classroom Finder App
+### 🔹 Payroll System (TypeScript + React + Java)
 
-* Mobile application built with Flutter
-* Search classrooms by building
-* Shows class schedules and locations
+* Development of a payroll system using TypeScript
+* Responsible for creating the **Employee Registration View** using React
+* Backend development using Java
+* Integration between frontend and backend services
 
-### 🔹 Job Board Web Platform
-
-* Web system for job listings
-* User management and role-based access
-* Backend and database integration
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ricardo821\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ricardo821\&layout=compact\&theme=tokyonight)
 
 ---
 
@@ -101,8 +91,7 @@
 
 ## 📫 Contact Me
 
-* ✉️ Email: [your_email@example.com](mailto:your_email@example.com)
-* 💼 LinkedIn: https://linkedin.com/in/your-profile
+* ✉️ Email: [j.r.leon821@gmail.com](mailto:j.r.leon821@gmail.com)
 * 🧑‍💻 GitHub: https://github.com/Ricardo821
 
 ---
